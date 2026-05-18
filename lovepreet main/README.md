@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="nakkas" width="460" />
+  <img src="assets/logo.svg" alt="Lovepreet" width="460" />
 </p>
 
 <p align="center">
@@ -8,34 +8,34 @@
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/nakkas"><img src="https://img.shields.io/npm/v/nakkas" alt="npm version" /></a>
-  <a href="https://www.npmjs.com/package/nakkas"><img src="https://img.shields.io/npm/dm/nakkas" alt="downloads" /></a>
-  <a href="https://github.com/arikusi/nakkas/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/nakkas" alt="license" /></a>
+  <a href="https://www.npmjs.com/package/Lovepreet"><img src="https://img.shields.io/npm/v/Lovepreet" alt="npm version" /></a>
+  <a href="https://www.npmjs.com/package/Lovepreet"><img src="https://img.shields.io/npm/dm/Lovepreet" alt="downloads" /></a>
+  <a href="https://github.com/arikusi/Lovepreet/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/Lovepreet" alt="license" /></a>
   <a href="https://github.com/arikusi/arikusi-marketplace"><img src="https://img.shields.io/badge/marketplace-arikusi-orange.svg" alt="Marketplace" /></a>
 </p>
 
 <p align="center">
-  Officially listed on the <a href="https://registry.modelcontextprotocol.io/?q=io.github.arikusi/nakkas"><strong>MCP Registry</strong></a>, <a href="https://glama.ai/mcp/servers/arikusi/nakkas"><strong>Glama</strong></a>, <a href="https://lobehub.com/mcp/arikusi-nakkas"><strong>LobeHub</strong></a>, and <a href="https://www.pulsemcp.com/servers/arikusi-nakkas"><strong>PulseMCP</strong></a>.
+  Officially listed on the <a href="https://registry.modelcontextprotocol.io/?q=io.github.arikusi/Lovepreet"><strong>MCP Registry</strong></a>, <a href="https://glama.ai/mcp/servers/arikusi/Lovepreet"><strong>Glama</strong></a>, <a href="https://lobehub.com/mcp/arikusi-Lovepreet"><strong>LobeHub</strong></a>, and <a href="https://www.pulsemcp.com/servers/arikusi-Lovepreet"><strong>PulseMCP</strong></a>.
 </p>
 
 <p align="center">
-  <a href="https://registry.modelcontextprotocol.io/?q=io.github.arikusi/nakkas"><img src="https://img.shields.io/badge/Official_MCP_Registry-active-brightgreen" alt="Official MCP Registry" /></a>
-  <a href="https://lobehub.com/mcp/arikusi-nakkas"><img src="https://lobehub.com/badge/mcp/arikusi-nakkas" alt="LobeHub" /></a>
-  <a href="https://deepwiki.com/arikusi/nakkas"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki" /></a>
+  <a href="https://registry.modelcontextprotocol.io/?q=io.github.arikusi/Lovepreet"><img src="https://img.shields.io/badge/Official_MCP_Registry-active-brightgreen" alt="Official MCP Registry" /></a>
+  <a href="https://lobehub.com/mcp/arikusi-Lovepreet"><img src="https://lobehub.com/badge/mcp/arikusi-Lovepreet" alt="LobeHub" /></a>
+  <a href="https://deepwiki.com/arikusi/Lovepreet"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki" /></a>
 </p>
 
 <p align="center">
-  <a href="https://glama.ai/mcp/servers/arikusi/nakkas">
-    <img width="380" height="200" src="https://glama.ai/mcp/servers/arikusi/nakkas/badge" alt="Glama Badge" />
+  <a href="https://glama.ai/mcp/servers/arikusi/Lovepreet">
+    <img width="380" height="200" src="https://glama.ai/mcp/servers/arikusi/Lovepreet/badge" alt="Glama Badge" />
   </a>
 </p>
 
-> *nakkaş* means painter/artist in Turkish (old).
+> *Lovepreet* means painter/artist in Turkish (old).
 
 ```
 "make a neon terminal logo with animated binary digits"
   → AI constructs JSON config
-  → nakkas renders to animated SVG
+  → Lovepreet renders to animated SVG
   → clean animated SVG output
 ```
 
@@ -58,9 +58,9 @@ Add to your config file:
 ```json
 {
   "mcpServers": {
-    "nakkas": {
+    "Lovepreet": {
       "command": "npx",
-      "args": ["-y", "nakkas@latest"]
+      "args": ["-y", "Lovepreet@latest"]
     }
   }
 }
@@ -69,7 +69,7 @@ Add to your config file:
 ### Claude Code (CLI)
 
 ```bash
-claude mcp add nakkas npx nakkas@latest
+claude mcp add Lovepreet npx Lovepreet@latest
 ```
 
 ### Cursor / Zed / Other MCP clients
@@ -77,9 +77,9 @@ claude mcp add nakkas npx nakkas@latest
 ```json
 {
   "mcpServers": {
-    "nakkas": {
+    "Lovepreet": {
       "command": "npx",
-      "args": ["-y", "nakkas@latest"]
+      "args": ["-y", "Lovepreet@latest"]
     }
   }
 }
@@ -88,17 +88,17 @@ claude mcp add nakkas npx nakkas@latest
 ### Local Development
 
 ```bash
-git clone https://github.com/arikusi/nakkas
-cd nakkas
+git clone https://github.com/arikusi/Lovepreet
+cd Lovepreet
 npm install && npm run build
 # Use dist/index.js as the command
 ```
 
 ## Quick Start
 
-Ask your AI (with Nakkas connected):
+Ask your AI (with Lovepreet connected):
 
-> "Make an animated SVG: dark terminal frame (800×200), glowing cyan text 'NAKKAS', neon glow filter, fade-in on load."
+> "Make an animated SVG: dark terminal frame (800×200), glowing cyan text 'Lovepreet', neon glow filter, fade-in on load."
 
 > "Create a loading spinner: a circle with a draw-on stroke animation that loops every 1.5 seconds."
 
@@ -108,7 +108,7 @@ Ask your AI (with Nakkas connected):
 
 ## Tools
 
-Nakkas provides three tools:
+Lovepreet provides three tools:
 
 | Tool | Purpose |
 |---|---|
@@ -320,14 +320,5 @@ GitHub READMEs render SVG through `<img>` tags, which strips JavaScript but keep
 
 If `render_svg` returns a warning about file size (over 50kb), the parametric curves or pattern groups are probably generating too many elements. Reduce `steps` on parametric curves or `count` on pattern groups. A grid-group with `cols: 50, rows: 50` produces 2500 elements, which adds up fast.
 
-## Tech Stack
 
-* TypeScript + Node.js 18+
-* `@modelcontextprotocol/sdk` (MCP server)
-* `zod` (schema validation and AI type guidance)
-* No external SVG libraries, pure XML construction
-* Vitest (280 tests)
 
-## License
-
-MIT. Built by [arikusi](https://github.com/arikusi).
